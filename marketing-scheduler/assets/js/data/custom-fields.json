@@ -1,0 +1,7 @@
+{
+  "fields": [
+    { "id": "budget", "label": "Budget", "type": "text", "placeholder": "e.g. ₹8k/week" },
+    { "id": "targetAudience", "label": "Target Audience", "type": "text", "placeholder": "e.g. Oracle DBAs" },
+    { "id": "utmCampaign", "label": "UTM Campaign", "type": "text", "placeholder": "e.g. oci-l100-q3" }
+  ]
+}

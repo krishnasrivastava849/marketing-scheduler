@@ -1,0 +1,64 @@
+[data-theme="dark"] {
+  --bg: #1a1816;
+  --surface: #292524;
+  --surface2: #1f1d1b;
+  --border: #3f3a36;
+  --border2: #57534e;
+  --text: #fafaf9;
+  --text2: #d6d3d1;
+  --text3: #78716c;
+  --brand: #f59e0b;
+  --brand-hover: #d97706;
+  --brand-light: #451a03;
+  --green-bg: #14532d;
+  --yellow-bg: #713f12;
+  --red-bg: #7f1d1d;
+  --blue-bg: #1e3a5f;
+  --purple-bg: #4c1d95;
+  --cyan-bg: #164e63;
+  --today: #451a03;
+  --today-ring: #f59e0b;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 16px 44px rgba(0, 0, 0, 0.55);
+  --c-Post-bg: #1e3a5f;
+  --c-Webinar-bg: #4c1d95;
+  --c-Blog-bg: #164e63;
+  --c-Email-bg: #831843;
+  --c-Newsletter-bg: #134e4a;
+  --c-Launch-bg: #7f1d1d;
+  --c-Event-bg: #713f12;
+  --c-Promotion-bg: #365314;
+  --c-Ad-bg: #7c2d12;
+  --c-Meeting-bg: #292524;
+  --c-Task-bg: #581c87;
+  --heat-1: #292524;
+  --heat-2: #78350f;
+  --heat-3: #92400e;
+  --heat-4: #b45309;
+  --heat-5: #d97706;
+}
+
+[data-theme="dark"] .cell.week-hl {
+  background: #2a2520;
+}
+
+[data-theme="dark"] .overlay {
+  background: rgba(0, 0, 0, 0.65);
+}
+
+[data-theme="dark"] .tt {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+[data-theme="dark"] .tt .tt-row {
+  color: var(--text3);
+}
+
+[data-theme="dark"] .toast {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
